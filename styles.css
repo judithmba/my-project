@@ -1,0 +1,215 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html{
+    min-height: 100vh;
+    background-image: url(./nature.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+body{
+    min-height: 100vh;
+    backdrop-filter: blur(30px);
+}
+nav{
+    background-color: rgba(240, 248, 255, 0.322);
+    backdrop-filter: blur(20px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em 10%;
+}
+.nav--links{
+    width: 70px;
+}
+nav ul{
+    display: flex;
+    gap: 1.5em;
+    list-style: none;
+    color: rgb(214, 121, 121);
+}
+.links{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 1.2em;
+    text-shadow: 0 2px  10px rgb(0, 0, 0);
+}
+.links:hover{
+    color: #fefefe;
+}
+.social--links i {
+color: white;
+font-size: 1.2em;
+transition: all .3s ease-in-out;
+text-shadow: 0 2px 10px black
+}
+.social--links a i:hover{
+    color: white;
+    transform: scale(1.2, 1.2);
+    text-shadow: 0 2px 10px black;
+    transition: all .3s ease-in-out;
+    transform: scale(1.2,1.2);
+}
+.social--links{
+    background-color: rgba(255, 255, 255, 0.363);
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    gap: 1em;
+}
+h3{
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+main {
+    display: flex;
+    justify-content: space-between;
+    padding: 5em;
+    align-items: center;
+}
+.main--1, .main--2 {
+    width: 40%;
+}
+.main--1 {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+.main--1 .social--links {
+    max-width: 40%;
+    justify-content: center;
+}
+.main--1 h3 {
+    color: lightcyan;
+}
+.main--1 h1 {
+    margin-top: -20px;
+    font-size: 3.5em;
+   background-image: linear-gradient(to left, white, lightcoral);
+   background-clip: text;
+   -webkit-text-fill-color: transparent;
+   color: transparent;
+}
+.main--btns{
+    display: flex;
+    gap: 1.2em;
+}
+.main--btns a {
+background-color: rgba(255, 255, 255, 0.24);
+color: white;
+padding: 16px 24px;
+font-size: 1.2em;
+text-decoration: none;
+border-radius: 8px;
+transition: all .3s ease-out;
+}
+.main--btns a:hover{
+    color: #fefefe;
+    transform: scale(1.2, 1.2);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.596);
+}
+.main--2 img {
+    width: 100%;
+}
+.tools  img {
+width: 70px;
+}
+.tools img:hover {
+transform: scale(1.1, 1.1);
+}
+.tools {
+    margin-top: 2em;
+    display: flex;
+    gap: 1.2em;
+}
+.about--me header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.about--me header h1 {
+    font-size: 4.5em;
+    color: white;
+}
+.about--me header p {
+    width: 80%;
+    text-align: center;
+    color: rgba(197, 193, 193, 0.89);
+    margin-top: 1em;
+}
+.about--me div img {
+    width: 70px;
+}
+.about--me div {
+    background-color: rgba(255, 255, 255, 0.178);
+    backdrop-filter: blur(50px);
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+.about--me {
+    display: flex;
+    justify-content: space-between;
+}
+.about-what-i-do {
+    display: flex;
+    flex-direction: column;
+    gap: 1.3em;
+}
+.about--me header, .about-what-i-do {
+    width: 45%;
+}
+.about--me header div p {
+    color: white;
+}
+.about--me header div a {
+    text-decoration: none;
+    font-size: 1.2em;
+color: white;
+}
+footer {
+background-color: rgba(255, 255, 255, 0.616);
+backdrop-filter: blur(20px);
+padding: 3em;
+margin-top: 2em;
+display: flex;
+justify-content: center;
+}
+
+
+
+
+
+
+
+@media (max-width: 880px) {
+nav ul {
+display: none;
+}
+main {
+    flex-direction: column;
+    padding: 5em 1em;
+}
+.main--1, .main--2 {
+    width: 90%;
+}
+.about--me {
+    flex-direction: column;
+    gap: 2em;
+    align-items: center;
+}
+.about--me header, .about-what-i-do {
+    width: 90%;
+}
+}
+
+
+
+@media () 
